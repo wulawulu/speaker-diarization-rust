@@ -1,6 +1,6 @@
 use anyhow::Result;
 use ndarray::{Array1, Array2};
-use std::collections::{HashMap, HashSet};
+use std::collections::HashSet;
 
 /// 聚类结果
 #[derive(Debug, Clone)]
@@ -205,11 +205,11 @@ impl AgglomerativeClustering {
     
     fn update_distances(
         &self,
-        distances: &mut Vec<Vec<f32>>,
-        clusters: &[HashSet<usize>],
-        i: usize,
-        j: usize,
-        new_cluster: &HashSet<usize>,
+        _distances: &mut Vec<Vec<f32>>,
+        _clusters: &[HashSet<usize>],
+        _i: usize,
+        _j: usize,
+        _new_cluster: &HashSet<usize>,
     ) {
         // 这个简化版本不更新距离矩阵,而是在需要时重新计算
         // 完整实现应该更新距离以提高效率

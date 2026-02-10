@@ -1,4 +1,3 @@
-use anyhow::Result;
 use realfft::{RealFftPlanner, RealToComplex};
 use std::sync::Arc;
 

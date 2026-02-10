@@ -2,7 +2,6 @@ use crate::features::{MelConfig, MelSpectrogram};
 use anyhow::{Context, Result};
 use candle_core::{Device, Tensor};
 use candle_nn::{linear, ops, Linear, Module, VarBuilder};
-use std::collections::VecDeque;
 
 /// 语音段
 #[derive(Debug, Clone)]
@@ -103,7 +102,7 @@ impl SimpleVad {
         let mut probs = Vec::with_capacity(n_frames);
         
         // 计算能量的统计信息
-        let mean_energy = energies.iter().sum::<f32>() / energies.len() as f32;
+        let _mean_energy = energies.iter().sum::<f32>() / energies.len() as f32;
         let max_energy = energies.iter().cloned().fold(0.0f32, f32::max);
         
         for i in 0..n_frames {

@@ -1,5 +1,5 @@
 use anyhow::{Context, Result};
-use hound::{WavReader, WavSpec};
+use hound::WavReader;
 use rubato::{FftFixedInOut, Resampler};
 use std::path::Path;
 
@@ -77,7 +77,7 @@ impl Audio {
             return Ok(self);
         }
         
-        let ratio = target_rate as f64 / self.sample_rate as f64;
+        let _ratio = target_rate as f64 / self.sample_rate as f64;
         let chunk_size = 1024;
         
         let mut resampler = FftFixedInOut::<f32>::new(
