@@ -1,0 +1,54 @@
+# 编译输出目录
+/target/
+
+# Cargo 生成的文件
+Cargo.lock          # 注意：对于二进制项目（bin），通常应提交 Cargo.lock；
+                    # 对于库（lib）项目，通常忽略它。
+                    # 如果你确定要忽略，请保留这一行；否则建议删除。
+
+# Rust 分析器/IDE 相关
+**/*.rs.bk
+*.bk
+
+# IntelliJ / CLion / RustRover
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# VS Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+# 如果你不想共享任何 VS Code 配置，可以注释掉上面几行并取消下面这行注释：
+# .vscode/
+
+# Emacs
+**/.dir-locals.el
+**/*~
+**/#*#
+**/.#*
+
+# Vim
+**/*.swp
+**/*.swo
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# 日志和临时文件
+*.log
+*.tmp
+*.temp
+
+# 测试相关（可选）
+/test_output/
